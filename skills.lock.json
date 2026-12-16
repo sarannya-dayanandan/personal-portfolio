@@ -1,0 +1,34 @@
+[
+  {
+    "name": "impeccable",
+    "repository": "pbakaus/impeccable",
+    "revision": "637e3adaa1adc72a38bbb80c82e1f200f239ceec",
+    "path": ".agents/skills/impeccable",
+    "files": 68,
+    "entry": "ef27a00774cf77a3e1a3a872c057434dfe2c539e"
+  },
+  {
+    "name": "humanizer",
+    "repository": "blader/humanizer",
+    "revision": "a7d8ee075f06e624024beac0d4485b179a5e16ab",
+    "path": "skills/humanizer",
+    "files": 1,
+    "entry": "70deea4acbd089883488d89783b8711114485689"
+  },
+  {
+    "name": "ui-ux-pro-max",
+    "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "revision": "4c3e245ba35b05be63768977a7e185acb95d77d4",
+    "path": ".claude/skills/ui-ux-pro-max",
+    "files": 89,
+    "entry": "5345c6f08256e0d7ac5a107d4261cc69219f3d6d"
+  },
+  {
+    "name": "diagram-design",
+    "repository": "cathrynlavery/diagram-design",
+    "revision": "f2013f5efdaedc65706aaf4fecedce7687c1223e",
+    "path": "skills/diagram-design",
+    "files": 342,
+    "entry": "16aa944dc52c29b5513922f023cebd7171a8d524"
+  }
+]

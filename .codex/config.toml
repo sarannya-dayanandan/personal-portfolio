@@ -1,0 +1,4 @@
+# Optional 21st MCP (formerly Magic). OAuth credentials stay outside Git.
+[mcp_servers.twentyfirst]
+url = "https://21st.dev/api/mcp"
+enabled = false
